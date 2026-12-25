@@ -1,169 +1,163 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=fira+code&size=40&duration=3000&pause=1500&color=7F3FF2&center=true&vCenter=true&width=700&height=120&lines=Hi+%F0%9F%91%8B+I'm+Ravindran+S;AI+%26+ML+Enthusiast;Full-Stack+Developer;Passionate+Coder" alt="Typing SVG" />
-</div>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=ravindran&label=Profile%20views&color=7F3FF2&style=flat" alt="ravindran" /> </p>
-
-<div align="center">
-  <img width="400" alt="GIF" src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
-</div>
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ravindran%20S&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20%C2%B7%20Linux%20Systems%20%C2%B7%20Full-Stack&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="Ravindran S" />
 
 <div align="center">
 
-𝗣𝘂𝗿𝘀𝘂𝗶𝗻𝗴 **𝗕.𝗘. 𝗶𝗻 𝗔𝗿𝘁𝗶𝗳𝗶𝗰𝗶𝗮𝗹 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 & 𝗠𝗮𝗰𝗵𝗶𝗻𝗲 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴**  
-𝗖𝗜𝗧 𝗖𝗼𝗹𝗹𝗲𝗴𝗲
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%"/>
-
-<div align="center">
-
-**𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴**
-- Linux kernel and OS wrapping 
-- ZenMode, Linux dotfiles 
-- Microdet 
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%"/>
-
-<div align="center">
-
-**𝗢𝗽𝗲𝗻 𝗳𝗼𝗿**
-Hackathon Collaborations &
-ML Freelancing Opportunities
-
-**𝗧𝗲𝗰𝗵 𝗙𝗼𝗰𝘂𝘀**
-- AOSP developer, Linux(LTS)
-- Software Developer (SDE - 1)
-- Machine Learning Engineer
-- AWS Cloud Deployment
-
-</div>
-
-<p align="center">
-
-<a href="https://ravindran-dev.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-1f2937?style=for-the-badge&logo=google-chrome&logoColor=white" />
+<a href="https://github.com/ravindran-dev">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7F3FF2&center=true&vCenter=true&width=720&height=50&lines=Hi+there%2C+I'm+Ravindran+%F0%9F%91%8B;I+build+keyboard-first+Linux+desktops;I+train+tiny%2C+fast+edge-AI+models;I+ship+full-stack+products+end+to+end" alt="Typing intro" />
 </a>
 
-<a href="mailto:ravindrans.dev@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ravindran&label=Profile%20views&color=7F3FF2&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/ravindran-dev?tab=followers"><img src="https://img.shields.io/github/followers/ravindran-dev?label=Followers&color=7F3FF2&style=for-the-badge&logo=github" alt="Followers" /></a>
+  <a href="https://ravindran-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-ravindran--dev.github.io-1f2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-<br/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=80&section=header" width="100%"/>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" alt="" /> About me
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=ravindran-dev&theme=tokyonight&ring=7F3FF2&fire=7F3FF2&currStreakLabel=7F3FF2&sideNums=7F3FF2&sideLabels=7F3FF2&dates=ffffff&hide_border=true" alt="GitHub Streak"/>
-</p>
+<table>
+  <tr>
+    <td width="58%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindran-dev&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub Activity Graph"/>
-</p>
+- 🎓 **B.E. Computer Science & Engineering (AI & ML)** at Chennai Institute of Technology, Chennai
+- 🐧 Building **[Dmon](https://github.com/ravindran-dev/Dmon)**, a keyboard-first desktop on Sway, and **[Archon](https://github.com/ravindran-dev/archon)**, a package manager for Arch Linux
+- 🧠 Training **[MicroDet](https://github.com/ravindran-dev/microdet_v2)**, a small anchor-free object detector for edge devices
+- 🚁 Drone Technology Team at **CIT NIDAR** · AI/ML Internship at **AICTE**
+- 🔐 Contributor to **AWS s2n-tls**
+- 🤝 Open to **hackathon collaborations** and **ML freelancing**
+- 📫 Reach me at **ravindrans.dev@gmail.com**
 
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ravindran-dev&theme=tokyonight" width="500"/>
-</p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" width="100%" alt="Coding" />
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ravindran-dev&theme=tokyonight" width="500"/>
-</p>
-
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ravindran-dev&theme=tokyonight" width="500"/>
-</p>
-
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ravindran-dev&theme=tokyonight" width="500"/>
-</p>
-
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ravindran-dev&theme=tokyonight" width="500"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%"/>
-
-<h3 align="center">Languages & Tools</h3>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="32" alt="" /> Highlights
 
 <div align="center">
 
-  <h4>Programming Languages</h4>
-  <p>
-    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript"/>
-    <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
-    <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
-  </p>
-
-  <h4>Frontend Development</h4>
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  </p>
-
-  <h4>Backend & Databases</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-    <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-    <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  </p>
-
-  <h4>AI, Data Science & Notebooks</h4>
-  <p>
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  </p>
-
-  <h4>Developer Tools</h4>
-  <p>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux"/>
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  </p>
+<table>
+  <tr>
+    <td align="center" width="25%"><b>LeetCode</b><br /><sub>Knight · 2085</sub></td>
+    <td align="center" width="25%"><b>CodeChef</b><br /><sub>Rating 1716</sub></td>
+    <td align="center" width="25%"><b>ICPC</b><br /><sub>2025</sub></td>
+    <td align="center" width="25%"><b>Hackathons</b><br /><sub>Ti Forge winner · AI for Sustainability</sub></td>
+  </tr>
+</table>
 
 </div>
 
-<br>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="32" alt="" /> Featured projects
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=header" width="100%"/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/Dmon">Dmon Desktop</a></h3>
+      <sub>A keyboard-first desktop shell and design system on Sway / Wayland for Arch Linux.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Sway-68751C?style=flat-square&logo=wayland&logoColor=white" alt="Sway" />
+      <img src="https://img.shields.io/badge/Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black" alt="Wayland" />
+      <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/archon">Archon</a></h3>
+      <sub>One package manager for Linux, with sandboxed AUR builds and optional eBPF monitoring on Arch.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/eBPF-FF6600?style=flat-square&logo=linux&logoColor=white" alt="eBPF" />
+      <img src="https://img.shields.io/badge/crates.io-archon--cli-E6B14A?style=flat-square&logo=rust&logoColor=white" alt="crates.io" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/Hertix">Hertix</a></h3>
+      <sub>A local-first music player and media library for Windows and Android.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/quantum">QuantumIDE</a></h3>
+      <sub>An offline-first, multi-language IDE: write, compile and run C++, Python, Java and JavaScript locally.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+      <img src="https://img.shields.io/badge/Monaco-00599C?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Monaco" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/nexus">NEXUS</a></h3>
+      <sub>Offline-first disaster coordination over a peer-to-peer mesh, with no internet and no server.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ravindran-dev/Datapilot">DataPilot</a></h3>
+      <sub>A team of AI agents that profiles, charts and explains any CSV or Excel file, then answers follow-up questions.</sub><br /><br />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+    </td>
+  </tr>
+</table>
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="32" alt="" /> Tech stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ravindran-dev/ravindran-dev/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Snake animation"/>
+
+**Languages**<br />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,rust,go,kotlin&theme=dark" alt="C, C++, Java, Python, JavaScript, TypeScript, Rust, Go, Kotlin" />
+
+**Web & backend**<br />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,nodejs,django,fastapi,postgres,mongodb,redis&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind, Node.js, Django, FastAPI, PostgreSQL, MongoDB, Redis" />
+
+**AI & data**<br />
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" alt="PyTorch, scikit-learn, OpenCV" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="48" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="48" alt="Pandas" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="48" alt="Jupyter" />
+
+**Systems & tools**<br />
+<img src="https://skillicons.dev/icons?i=linux,arch,bash,neovim,git,github,docker,aws,tauri,electron,androidstudio,postman,figma&theme=dark" alt="Linux, Arch, Bash, Neovim, Git, GitHub, Docker, AWS, Tauri, Electron, Android Studio, Postman, Figma" />
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=60&section=footer" width="100%"/>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" alt="" /> GitHub activity
 
-<h3 align="center"> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px; vertical-align: middle;">Connect with me 🤝</h3>
+<div align="center">
 
-<div align="center" class="icons-social">
-    <a style="margin: 0 10px;" target="_blank" href="https://www.linkedin.com/in/ravindran-s-982702327">
-        <img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png">
-    </a>
-    <a style="margin: 0 10px;" target="_blank" href="https://github.com/ravindran-dev">
-        <img src="https://img.icons8.com/doodle/40/000000/github--v1.png">
-    </a>
-    <a style="margin: 0 10px;" target="_blank" href="https://stackoverflow.com/users/32134462/ravindran-s">
-        <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/000000/external-stack-overflow-is-a-question-and-answer-site-for-professional-logo-color-tal-revivo.png">
-    </a>
-    <a style="margin: 0 10px;" target="_blank" href="https://www.youtube.com/your-channel">
-        <img src="https://img.icons8.com/doodle/1x/youtube--v2.png">
-    </a>
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=ravindran-dev&theme=tokyonight&ring=7F3FF2&fire=7F3FF2&currStreakLabel=7F3FF2&sideNums=7F3FF2&sideLabels=7F3FF2&dates=ffffff&hide_border=true" width="80%" alt="GitHub streak" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ravindran-dev&theme=tokyonight" height="170" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ravindran-dev&theme=tokyonight" height="170" alt="Repos per language" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ravindran-dev&theme=tokyo-night&hide_border=true&area=true&color=7F3FF2&line=7F3FF2&point=ffffff" width="100%" alt="Contribution graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ravindran-dev/ravindran-dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ravindran-dev/ravindran-dev/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/ravindran-dev/ravindran-dev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
+</picture>
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="32" alt="" /> Let's connect
+
+<div align="center">
+
+<a href="https://ravindran-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-7F3FF2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ravindran-s-982702327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/ravindrans_dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=111111" alt="LeetCode" /></a>
+<a href="https://stackoverflow.com/users/32134462/ravindran-s"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+<a href="mailto:ravindrans.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br /><br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+stopping+by!;Let's+build+something+great+together." alt="Thanks for stopping by" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="" />
