@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" preserveAspectRatio="none" role="img" aria-label="">
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+</defs>
+<path d="M0 38.5 C 360.0 82.5, 720.0 5.5, 1200 55.0 V 110 H 0 Z" fill="url(#acc)" opacity=".35"><animate attributeName="d" values="M0 38.5 C 360.0 82.5, 720.0 5.5, 1200 55.0 V 110 H 0 Z;M0 49.5 C 300.0 11.0, 600.0 88.0, 1200 38.5 V 110 H 0 Z;M0 38.5 C 360.0 82.5, 720.0 5.5, 1200 55.0 V 110 H 0 Z" dur="11s" repeatCount="indefinite"/></path>
+<path d="M0 49.5 C 300.0 11.0, 600.0 88.0, 1200 38.5 V 110 H 0 Z" fill="url(#acc)" opacity=".85"><animate attributeName="d" values="M0 49.5 C 300.0 11.0, 600.0 88.0, 1200 38.5 V 110 H 0 Z;M0 38.5 C 360.0 82.5, 720.0 5.5, 1200 55.0 V 110 H 0 Z;M0 49.5 C 300.0 11.0, 600.0 88.0, 1200 38.5 V 110 H 0 Z" dur="9s" repeatCount="indefinite"/></path>
+</svg>

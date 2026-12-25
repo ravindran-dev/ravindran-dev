@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ravindran S">
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B0F1A"/><stop offset=".55" stop-color="#160F2E"/><stop offset="1" stop-color="#062830"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" spreadMethod="reflect">
+    <stop offset="0" stop-color="#C4B5FD"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#67E8F9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+  </pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <clipPath id="r"><rect width="1200" height="320" rx="24"/></clipPath>
+  <style>
+  .f{opacity:0;animation:up .8s ease-out forwards}
+  @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="180" cy="80" r="140" fill="#8B5CF6" opacity=".35" filter="url(#blur)">
+      <animate attributeName="cx" values="180;320;180" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;150;80" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="260" r="160" fill="#22D3EE" opacity=".25" filter="url(#blur)">
+      <animate attributeName="cx" values="1000;840;1000" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="260;180;260" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  <rect y="316" width="1200" height="4" fill="url(#acc)"/>
+</g>
+<text class="f" style="animation-delay:0s" x="600.0" y="102.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" letter-spacing="6" fill="#22D3EE">HI, I&#x27;M</text>
+<text class="f" style="animation-delay:0.15s" x="600.0" y="174.0" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-weight="800" font-size="76" fill="url(#name)">Ravindran S</text>
+<text class="f" style="animation-delay:0.3s" x="600.0" y="206" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="21" fill="#9DA7B3">AI &amp; ML Engineer  ·  Linux Systems Builder  ·  Full-Stack Developer</text>
+<g class="f" style="animation-delay:0.45s"><rect x="269" y="242" width="187" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="url(#acc)" stroke-opacity=".7"/><text x="362" y="264" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#E6EDF3">B.E. CSE (AI &amp; ML)</text><rect x="468" y="242" width="299" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="url(#acc)" stroke-opacity=".7"/><text x="617" y="264" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#E6EDF3">Chennai Institute of Technology</text><rect x="778" y="242" width="152" height="34" rx="17" fill="#ffffff" fill-opacity=".06" stroke="url(#acc)" stroke-opacity=".7"/><text x="855" y="264" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#E6EDF3">Chennai, India</text></g>
+</svg>

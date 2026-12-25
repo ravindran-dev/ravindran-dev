@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" role="img" aria-label="Dmon Desktop">
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#30363D"/><stop offset="1" stop-color="#22D3EE"/><animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="438" height="208" rx="16" fill="url(#card)" stroke="url(#edge)" stroke-width="1.5"/>
+<text x="24" y="38" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="2.5" fill="#22D3EE">LINUX DESKTOP</text>
+<text x="24" y="74" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-weight="800" font-size="26" fill="#E6EDF3">Dmon Desktop</text>
+<g transform="translate(388,22)"><circle cx="14" cy="14" r="14" fill="#ffffff" fill-opacity=".06"/>
+  <path d="M9 19 19 9M11 9h8v8" fill="none" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="24" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#9DA7B3">A keyboard-first desktop shell and design</text><text x="24" y="125" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="14.5" fill="#9DA7B3">system on Sway and Wayland for Arch Linux.</text>
+<rect x="24" y="166" width="52" height="26" rx="13" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".45"/><text x="50" y="184" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#C4B5FD">Sway</text><rect x="84" y="166" width="75" height="26" rx="13" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".45"/><text x="122" y="184" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#C4B5FD">Wayland</text><rect x="168" y="166" width="98" height="26" rx="13" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".45"/><text x="217" y="184" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#C4B5FD">Arch Linux</text>
+</svg>
